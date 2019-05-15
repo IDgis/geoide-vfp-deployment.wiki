@@ -48,7 +48,7 @@ De standaardconfiguratie gaat ervan uit dat de mappen worden aangemaakt in de ro
 1. Maak een map geoide-vfp\conf
 1. Kopieer de file crs-geoide-default.conf uit de map geoide-vfp\geoide-vfp-[versie] naar de map geoide-vfp\conf
 1. hernoem de file crs-geoide-default.conf naar crs-geoide.conf
-1. Maak een map geoide-crs-config op een schijf op de server
+1. Maak een map geoide-vfp-config op een schijf op de server
 1. Pak geoide-vfp-[versie]-[crs/ca]-config.zip uit in deze map 
 
 Als het goed is heb je nu de volgende mappen/bestanden:
