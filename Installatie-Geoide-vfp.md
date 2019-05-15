@@ -133,6 +133,8 @@ De viewerinstallatie kan lokaal worden getest door de volgende URL te openen in 
 
 bijv. _http://localhost:9000/geoide/test/afdelingen_
 
+In het netwerk verkeer van de browser (F12 -> Network) moeten de request vanuit de viewer naar de deegree wms-services ook lopen via de servernaam en niet via localhost.
+
 Daarnaast is het aan te bevelen om te testen of de geoide-vfp viewer en deegree toegankelijk is vanaf de terminal-server en/of werkstation waarop CRS/CA draait, door op dat systeem in te loggen en bovenstaande url's in Internet Explorer in te voeren. Met dit verschil dat i.p.v. localhost de hostnaam van de server waarop de geoide-vfp viewer / deegree draait, wordt gebruikt.
 
 Bij eventuele problemen kan de oorzaak waarschijnlijk worden gevonden in de log bestanden in de map geoide-vfp-[versie]/logs
