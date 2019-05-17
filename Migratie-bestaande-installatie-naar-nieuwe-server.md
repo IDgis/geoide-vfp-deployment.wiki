@@ -3,7 +3,7 @@ De installatie stappen zijn groten deels gelijk aan een eerste installatie. Gebr
 - Installeer Java (versie 8)
 - Set JAVA_HOME en PATH
 - Kopieer geoide-vfp vanuit een backup zip van bestaande instantie. In overleg kan een nieuwe versie geinstalleerd worden.
-- Kopieer geoide-vfp-config vanuit een backup zip van bestaande instantie. De configuratie is altijd klant specifiek. Daarom kan ook vaak niet de default terug gezet worden.
+- Kopieer geoide-vfp-config vanuit een backup zip van bestaande instantie. De configuratie is altijd klant specifiek. Daarom kan ook vaak niet de default vanuit een nieuwe release gebruikt worden.
 - Kopieer crs-geoide.conf naar de nieuwe locatie. Controleer de instellingen en pas zonodig aan. 
 - Installeer Geoide als een service.
 - Controleer de wms/wfs op localhost:8080/crs-deegree-webservices/services?request=GetCapabilities&service=WMS
