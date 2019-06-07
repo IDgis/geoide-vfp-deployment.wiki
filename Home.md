@@ -16,7 +16,7 @@
 - Updateinstructies
 
 ### Systeemvereisten
-- Gelijk aan CA3 van Meulenkamp
+- Gelijk aan CRS2/CA3 van Meulenkamp
 - Java 8 van azul cq. zulu
 
 
