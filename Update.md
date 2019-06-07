@@ -1,0 +1,1 @@
+De installatie stappen zijn grotendeels gelijk aan een eerste installatie. Gebruik nu echter de bestaande configuratie bestanden van de oude server.
