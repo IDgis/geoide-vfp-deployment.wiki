@@ -32,7 +32,7 @@ De Geoide programmatuur is voor CRS en CA identiek. Vandaar zie je vaak CRS staa
 Geoide CRS vereist een installatie van de 64 bits Java JRE 1.8 of hoger. Vanwege de vereiste PKI-certificaten van de overheid die niet aanwezig zijn in de Java van Oracle maar wel in die van Azul, gebruiken we de ZULU versie van java:
 https://www.azul.com/downloads/zulu/zulu-windows/
 
-Deze dient geïnstalleerd te worden conform de installatiehandleidingvan Azul: http://zulu.org/zulu-community/zuludocs/.
+Deze dient geïnstalleerd te worden conform de installatiehandleidingvan Azul: https://docs.azul.com/zulu/zuludocs/.
 Het is van belang om JAVA_HOME en de PATH variabelen goed in te stellen. Lees hiervoor het "Post Installation Tasks" hoofdstuk van de installatiehandleiding van Azul.
 
 Na installatie kan in een commandprompt / opdrachtprompt worden nagegaan dat de juiste versie is geïnstalleerd:
