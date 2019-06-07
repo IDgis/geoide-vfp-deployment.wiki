@@ -1,6 +1,7 @@
 <div align="right"><A href="https://github.com/IDgis/geoide-develop/wiki">Geoide-overzicht</A></div> 
 
 ### Inhoudsopgave:
+- Systeemvereisten
 - Onderdelen
 - Installatie JRE
 - Uitpakken bestanden Geoide
@@ -13,6 +14,11 @@
 - Windows services afhankelijkheden
 - Installatie aparte testomgeving
 - Updateinstructies
+
+### Systeemvereisten
+- Gelijk aan CA3 van Meulenkamp
+- Java 8 van azul cq. zulu
+
 
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
 - ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
