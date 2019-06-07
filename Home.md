@@ -18,6 +18,7 @@
 ### Systeemvereisten
 - Gelijk aan CRS2/CA3 van Meulenkamp
 - Java 8 van azul cq. zulu
+- Windows versie: 2008R2, 2012, 2012R2, 2016  
 
 
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
