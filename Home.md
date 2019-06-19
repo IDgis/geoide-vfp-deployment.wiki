@@ -24,8 +24,8 @@
 - [``geoide-vfp-[versie].zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.2.3.zip): distributie van de geoide viewer
 
 - 1 van de configuratiefiles:
-    - [``geoide-vfp-[versie]-ca-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.2.3-crs-config.zip): zip file met default viewer en services configuratie files
-    - [``geoide-vfp-[versie]-crs-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.2.3-ca-config.zip): zip file met default viewer en services configuratie files
+    - [``geoide-vfp-[versie]-ca-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.2.3-ca-config.zip): zip file met default viewer en services configuratie files
+    - [``geoide-vfp-[versie]-crs-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.2.3-crs-config.zip): zip file met default viewer en services configuratie files
 
 
 De Geoide programmatuur is voor CRS en CA identiek. Vandaar zie je vaak CRS staan. Dit kan geen kwaad. Alleen de kaartconfiguratie in geoide-vfp-[versie]-[crs/ca]-config.zip is verschillend voor beide applicaties. 
