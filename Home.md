@@ -122,7 +122,9 @@ Voor het installeren en starten van de viewerapplicatie:
 - installeer de service met het commando ``geoide-vfp install``
 - start de service met het commando ``geoide-vfp start``
 
-Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart.
+Het starten van de service kan ook via de windows service manager. De service wordt bij het opstarten van de machine automatisch gestart. 
+
+Mocht de service vaak niet goed opkomen, dan kan je een windows taak aanmaken die bijvoorbeeld elke 5 minuten de service start. Als de service al gestart is, gebeurt er niets. De taak moet het programma 'powershell' starten. De argumenten voor powershell zijn dan: -command &{sasv -Name "geoide-vfp"}
 
 ### Logo print-templates
 Het logo moet komen in de map C:\geoide-vfp-config\templates.
