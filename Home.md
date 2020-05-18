@@ -126,6 +126,8 @@ Het starten van de service kan ook via de windows service manager. De service wo
 
 Mocht de service vaak niet goed opkomen, dan kan je een windows taak aanmaken die bijvoorbeeld elke 5 minuten de service start. Als de service al gestart is, gebeurt er niets. De taak moet het programma 'powershell' starten. De argumenten voor powershell zijn dan: -command &{sasv -Name "geoide-vfp"}
 
+![](https://github.com/IDgis/geoide-vfp-deployment/blob/master/geoide-vfp-start-service-task-scheduler.png)
+
 ### Logo print-templates
 Het logo moet komen in de map C:\geoide-vfp-config\templates.
 De bestaande templates zoeken naar het bestand logo.png. Hernoem dus het logo naar logo.png. Is het bestandsformaat geen png maar bijvoorbeeld jpg, hernoem dan logo.png in de templates naar logo.jpg. Verander dan de naam van het logo naar logo.jpg.
