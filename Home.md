@@ -21,11 +21,11 @@
 
 
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
-- [``geoide-vfp-[versie].zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.0.zip): distributie van de geoide viewer
+- [``geoide-vfp-[versie].zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.2.zip): distributie van de geoide viewer
 
 - 1 van de configuratiefiles:
-    - [``geoide-vfp-[versie]-ca-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.0-ca-config.zip): zip file met default viewer en services configuratie files
-    - [``geoide-vfp-[versie]-crs-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.0-crs-config.zip): zip file met default viewer en services configuratie files
+    - [``geoide-vfp-[versie]-ca-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.2-ca-config.zip): zip file met default viewer en services configuratie files
+    - [``geoide-vfp-[versie]-crs-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.2-crs-config.zip): zip file met default viewer en services configuratie files
 
 - Logo van de klant:
  Nodig voor de geprinte kaarten. Opvragen bij EJM.
@@ -130,7 +130,7 @@ Mocht de service vaak niet goed opkomen, dan kan je een windows taak aanmaken di
 
 ### Logo print-templates
 Het logo moet komen in de map C:\geoide-vfp-config\templates.
-De bestaande templates zoeken naar het bestand logo.png. Hernoem dus het logo naar logo.png. Is het bestandsformaat geen png maar bijvoorbeeld jpg, hernoem dan logo.png in de templates naar logo.jpg. Verander dan de naam van het logo naar logo.jpg.
+De bestaande templates zoeken naar het bestand logo.png. Hernoem dus het logo naar logo.png. Is het bestandsformaat geen png maar bijvoorbeeld jpg, hernoem dan logo.png in de templates naar logo.jpg. Verander dan de naam van het logo naar logo.jpg. De verhouding van het plaatje kan het beste breedte:hoogte = 3:1 zijn.
 
 ### Netwerkinstellingen
 De poorten ``http.port`` en ``crs/services/port`` moeten toegankelijk zijn vanaf de (terminal) server en/of ieder werkstation waarop de CRS/CA desktop applicatie draait. Pas hiervoor zo nodig de netwerkomgeving aan. 
