@@ -185,16 +185,3 @@ Installeren van een service met de naam geoide-vfp-test:
 - Installeer en start de service zoals hiervoor beschreven met dit verschil dat i.p.v. geoide-vfp.bat het bestand geoide--vfp-test.bat moet worden gebruikt.
 
 ***
-### Updateinstructies
-De installatieset van Geoide CRS update bestaat uit:
-
-- ``geoide-vfp-[versie].zip``: distributie van de geoide viewer
-- ``geoide-vfp-[verise]-[crs/ca]-config.zip``: zip file met default viewer en services configuratie files
-
-Instructies voor het installeren van een nieuwe versie:
-1. Stop de windows service en verwijder deze: ``geoide-vfp stop`` en ``geoide-vfp remove``.
-1. Vervang de map geoide-vfp/geoide-vfp-[versie] met de inhoud van de ``geoide-vfp-[versie].zip``.
-1. Vervang op dezelfde manier ook de configuratie.
-1. Installeer en start de services opnieuw: ``geoide-vfp install`` en ``geoide-vfp start``.
-
-
