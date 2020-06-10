@@ -13,7 +13,7 @@ Installeer dan de nieuwe service
 # Bijwerken taken in taakplanner
 Als laatste moet je controleren of de bijbbehorende taken nog goed zijn ingesteld. Er kunnen twee taken gedefineerd zijn:
 - Een taak (geoide-vfp-start) om de geoide-vfp-service elke x minuten te starten. Controleer of deze taak nog de juiste service start.
-- Een taak (geoide-featureInfo-refresh-table) om een tabel in de database te verversen. Controleer of deze taak de juiste versie van de het sql-script pakt.
+- Een taak (geoide-featureInfo-refresh-table) om een tabel in de database te verversen. Controleer of deze taak de juiste versie van het sql-script pakt.
 
 Zijn deze taken er niet, dan hoeven ze ook niet aangemaakt te worden.
 
