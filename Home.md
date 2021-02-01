@@ -21,11 +21,11 @@
 
 
 ### De installatieset van Geoide CRS/CA bestaat uit de volgende onderdelen:
-- [``geoide-vfp-[versie].zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.2.zip): distributie van de geoide viewer
+- [``geoide-vfp-[versie].zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.3.zip): distributie van de geoide viewer
 
 - 1 van de configuratiefiles:
-    - [``geoide-vfp-[versie]-ca-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.2-ca-config.zip): zip file met default viewer en services configuratie files
-    - [``geoide-vfp-[versie]-crs-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.2-crs-config.zip): zip file met default viewer en services configuratie files
+    - [``geoide-vfp-[versie]-ca-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.3-ca-config.zip): zip file met default viewer en services configuratie files
+    - [``geoide-vfp-[versie]-crs-config.zip``](http://148.251.183.26/geoide-installatie/geoide-vfp-1.4.3-crs-config.zip): zip file met default viewer en services configuratie files
 
 - Logo van de klant:
  Nodig voor de geprinte kaarten. Opvragen bij EJM.
